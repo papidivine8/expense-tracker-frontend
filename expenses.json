@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "date": "2026-07-28",
+        "category": "groceries",
+        "amount": 29,
+        "notes": "rice, milk, oats"
+    },
+    {
+        "id": 2,
+        "date": "2026-07-25",
+        "category": "transport",
+        "amount": 35
+    },
+    {
+        "id": 3,
+        "date":"2026-07-28",
+        "category": "transport",
+        "amount": 13
+        
+    }
+]
