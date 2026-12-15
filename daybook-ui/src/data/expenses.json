@@ -1,0 +1,33 @@
+[
+    {
+        "id": 1,
+        "title": "Bi-weekly Groceries",
+        "date": "2026-07-28",
+        "category": "Groceries",
+        "amount": 29,
+        "notes": "rice, milk, oats"
+    },
+    {
+        "id": 2,
+        "title": "Uber to Work",
+        "date": "2026-07-25",
+        "category": "Transport",
+        "amount": 35
+    },
+    {
+        "id": 3,
+        "title": "Bus Public Transport",
+        "date":"2026-07-28",
+        "category": "Transport",
+        "amount": 13
+        
+    },
+    {
+        "id": 4,
+        "title": "Morning Coffee",
+        "date": "2026-12-12",
+        "category": "Food & Drink",
+        "amount": 12,
+        "notes": "At coffee hut, weekly reward."
+    }
+]
